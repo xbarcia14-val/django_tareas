@@ -128,8 +128,4 @@ def tasks_completed(request):
 
 
 
-
-
-
-
         
